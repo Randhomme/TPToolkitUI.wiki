@@ -1,3 +1,3 @@
 Welcome to the TPToolkitUI wiki!
 
-There is nothing here ... yet
+Navigate to the page of your interest using the sidebar.
