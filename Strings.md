@@ -16,4 +16,4 @@ You can't add, remove or reorder vanilla strings. You can't modify the string ID
 ### Custom strings
 You can add new game header files, and new strings inside them. You can modify the key and the value of each string as you want.  
 If you add a game header file with the same name as a vanilla game header file, your new strings will be added at the end of the same game header file.  
-If you add a string with an already existing key, the translated text in the game will be the last translation of the key available in the language file.
+If you add a string with an already existing key, the translated text in the game will be the last translation of the key available in the language file. And the first translated text will be overwritten by the second one when importing the game strings again in the tool.
