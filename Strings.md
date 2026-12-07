@@ -1,4 +1,4 @@
-If you go to the `Strings` tab of the tool, you will be able to import the game strings, then modify, and export the translated txt file as well as the game header files.
+If you go to the `Strings` tab of the tool, you will be able to import the game strings, modify, and export the translated txt file as well as the game header files.
 
 ## Importing game strings
 To import game strings into the tool, click on `Import game strings`. The tool will ask you two things :
