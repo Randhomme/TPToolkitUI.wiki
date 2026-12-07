@@ -1,1 +1,19 @@
-## Strings editor
+If you go to the `Strings` tab of the tool, you will be able to import the game strings, then modify, and export the translated txt file as well as the game header files.
+
+## Importing game strings
+To import game strings into the tool, click on `Import game strings`. The tool will ask you two things :
+- The txt file corresponding to the language of your choice (for exemple `English_GameStrings.txt` located in the `Strings` folder by default).
+- The game header files directory containing all the `.h` files (for exemple `Strings/GameDefines`)
+
+## Modifying game strings
+The game strings are separated in two tabs : `Vanilla strings` and `Custom strings`. The reason is the game uses hardcoded numbers to retrieve some game strings, so the vanilla strings need to have specific numbers in the game header files. And by default, the game also uses some specific strings, like in the game screens. That's why the vanilla strings need to stay untouched.
+
+Each strings are grouped by their game header file. Each string has a key (or an ID) and a value (the translated text corresponding to the language file you chose).
+
+### Vanilla strings
+You can't add, remove or reorder vanilla strings. You can't modify the string ID, you can only modify the translated text.
+
+### Custom strings
+You can add new game header files, and new strings inside them. You can modify the key and the value of each string as you want.  
+If you add a game header file with the same name as a vanilla game header file, your new strings will be added at the end of the same game header file.  
+If you add a string with an already existing key, the translated text in the game will be the last translation of the key available in the language file.
