@@ -23,9 +23,9 @@ If you add a game header file with the same name as a vanilla game header file, 
 If you add a string with an already existing ID, the translated text in the game will be the last translation of the key available in the language file. And the first translated text will be overwritten by the second one when importing the game strings again in the tool.
 
 ## Merge translation
-Merge a translation into the currently loaded translation by clicking the `Merge translation` button. This will replace existing translated IDs by the translated IDs from the selected translation txt file.
+Merge a translation into the currently loaded translation by clicking the `Merge translation` button. This will replace existing translated IDs by the translated IDs from the selected translation txt file. All the string IDs will stay in place, only the translation text will be replaced.
 
-The main use of this feature is adding new strings, then merging a translation to quickly have your new strings in a new translation.
+This feature is very useful when adding strings, to quickly have your new strings in a new translation.
 
 ## Export translation
 
