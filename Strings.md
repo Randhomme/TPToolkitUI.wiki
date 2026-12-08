@@ -30,6 +30,6 @@ This feature is very useful when adding strings, to quickly have your new string
 ## Export translation
 Export the translation file by clicking on the `Export translation` button. The tool will ask you where to save the txt file, and will export all the string IDs with their translated text.
 
-You can technically have the same string ID more than once, but the game will only use the last translated text for a specified ID.
+The tool doesn't check for duplicates, because you can technically have the same string ID more than once, and the game will only use the last translated text for a specified ID.
 
 ## Export game header files
