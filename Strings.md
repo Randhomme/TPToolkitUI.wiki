@@ -20,13 +20,16 @@ You can't add, remove or reorder vanilla strings. You can't modify the string ID
 ### Custom strings
 You can add new game header files, and new strings inside them. You can modify the ID and the translation of each string as you want.  
 If you add a game header file with the same name as a vanilla game header file, your new strings will be added at the end of the same game header file.  
-If you add a string with an already existing ID, the translated text in the game will be the last translation of the key available in the language file. And the first translated text will be overwritten by the second one when importing the game strings again in the tool.
+If you add a string with an already existing ID, the translated text in the game will be the last translation of the ID available in the language file. And the first translated text will be overwritten by the second one when importing the game strings again in the tool.
 
 ## Merge translation
 Merge a translation into the currently loaded translation by clicking the `Merge translation` button. This will replace existing translated IDs by the translated IDs from the selected translation txt file. All the string IDs will stay in place, only the translation text will be replaced.
 
-This feature is very useful when adding strings, to quickly have your new strings in a new translation.
+This feature is very useful when adding strings, to quickly have your new strings in a new translation so the game doesn't crash when you change the laguage used in the game.
 
 ## Export translation
+Export the translation file by clicking on the `Export translation` button. The tool will ask you where to save the txt file, and will export all the string IDs with their translated text.
+
+You can technically have duplicates, but the game will only use the last translated text for a specified ID.
 
 ## Export game header files
