@@ -33,3 +33,10 @@ Export the translation file by clicking on the `Export translation` button. The 
 The tool doesn't check for duplicates, because you can technically have the same string ID more than once, and the game will only use its last translated text.
 
 ## Export game header files
+Export the game header files into a specified directory by clicking the `Export game header files` button. The tool will ask you to select a directory, and write all the header files.
+
+The tool will create a header file for each section displayed in vanilla strings and custom strings. If a section is in both vanilla strings and custom strings, the custom strings IDs of the section will be added to the end of the same header file as the vanilla strings.
+
+The tool doesn't check for duplicates, because an already defined string ID will simply overwrite its previous definition, resulting in one single string ID.
+
+The tool will overwrite existing header files if needed, and will delete unused header files at the end of the export.
